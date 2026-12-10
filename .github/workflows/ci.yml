@@ -17,7 +17,9 @@ jobs:
           sudo apt-get install -y gfortran
           gfortran --version
       - name: Testes
-        run: make test
+        run: |
+          chmod +x bin/ara333
+          make test
       - name: Build
         run: make build
       - name: Demo
