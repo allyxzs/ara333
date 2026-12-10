@@ -1,0 +1,6 @@
+ara333-bin
+test_ara333
+*.mod
+*.o
+__pycache__/
+*.pyc
