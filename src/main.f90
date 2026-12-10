@@ -1,3 +1,4 @@
+! Linguagem principal: Fortran.
 ! main.f90 — ponto de entrada do ARA 333.
 !
 ! ARA 333 — Geometria Diferencial, por allyxzs.
