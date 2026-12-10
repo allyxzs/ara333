@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320">
+<rect x="0" y="0" width="680" height="320" fill="#ffffff"/>
+<text x="340" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a5276">Helice com triedro de Frenet - ARA 333</text>
+<polyline points="371.2,147.0 366.8,146.5 362.0,146.3 356.9,146.4 351.4,147.0 345.8,148.0 340.0,149.4 334.2,151.3 328.6,153.6 323.1,156.3 318.0,159.4 313.2,162.9 308.8,166.8 305.0,170.9 301.8,175.4 299.3,180.0 297.4,184.8 296.3,189.7 295.9,194.7 296.3,199.7 297.4,204.6 299.3,209.4 301.8,214.0 305.0,218.4 308.8,222.6 313.2,226.4 318.0,229.9 323.1,233.1 328.6,235.8 334.2,238.1 340.0,239.9 345.8,241.4 351.4,242.4 356.9,242.9 362.0,243.1 366.8,242.9 371.2,242.4 375.0,241.5 378.2,240.4 380.7,239.1 382.6,237.6 383.7,235.9 384.1,234.3 383.7,232.6 382.6,231.0 380.7,229.5 378.2,228.1 375.0,227.0 371.2,226.2 366.8,225.6 362.0,225.4 356.9,225.6 351.4,226.2 345.8,227.2 340.0,228.6 334.2,230.5 328.6,232.8 323.1,235.5 318.0,238.6 313.2,242.1 308.8,246.0" fill="none" stroke="#1a5276" stroke-width="2"/>
+<circle cx="308.823086" cy="166.792034" r="5" fill="#1a5276"/>
+<line x1="308.823086" y1="166.792034" x2="276.707526" y2="198.313310" stroke="#e74c3c" stroke-width="2.5"/>
+<text x="284.707526" y="202.313310" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e74c3c">T</text>
+<line x1="308.823086" y1="166.792034" x2="347.794229" y2="189.292034" stroke="#2ecc71" stroke-width="2.5"/>
+<text x="355.794229" y="193.292034" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2ecc71">N</text>
+<line x1="308.823086" y1="166.792034" x2="353.162903" y2="159.112152" stroke="#e67e22" stroke-width="2.5"/>
+<text x="361.162903" y="163.112152" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e67e22">B</text>
+<text x="470" y="90" font-family="sans-serif" font-size="13" fill="#e74c3c">T tangente</text>
+<text x="470" y="112" font-family="sans-serif" font-size="13" fill="#2ecc71">N normal</text>
+<text x="470" y="134" font-family="sans-serif" font-size="13" fill="#e67e22">B binormal</text>
+<text x="470" y="164" font-family="sans-serif" font-size="13" fill="#555555">kappa = 0.5, tau = 0.5</text>
+</svg>
